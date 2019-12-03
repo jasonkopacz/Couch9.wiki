@@ -48,6 +48,6 @@ col name        | data type           | details
 created_at   | datetime     |not null
 updated_at    | datetime     |not null
 
-*user_id references users
-*host_id references users
-location_id references spots
+* user_id references users
+* host_id references users
+* location_id references spots
