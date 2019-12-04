@@ -1,0 +1,75 @@
+ {
+  entities: {
+    Spots: {
+      1: {
+        id: 1,
+        description: "Very cozy, rustic charm. Relax inside or take a stroll to the nearby downtown area.",
+        host_id: 482,
+      },
+      2: {
+        id: 2,
+        description: "Smack-dab in the center of everything.",
+        host_id: 57,
+      },
+      3: {
+        id: 3,
+        description: "Countryside peaceful cottage. Relax your troubles away.",
+        host_id: 1,
+      }
+    },
+    Users: {
+      482: {
+        id: 482,
+        username: "Oldboy52",
+        email: "Oldboy52@gmail.com",        
+      },
+      25: {
+        id: 25,
+        username: "WorldTraveller10",
+        email: "Whatsupdude10@aol.com",
+      }
+    },
+    Reviews: {
+      1: {
+        author_id: 11,
+        host_id: 482,
+        body: "His place was exactly as it was described. I recommend it to anyone traveling in the area."
+      },
+      397: {
+        author_id: 988,
+        host_id: 388,
+        body: "Creepy old man that tried coming in to the bathroom as I showered."
+      },
+      12: {
+        author_id: 25,
+        host_id: 88,
+        body: "You get what you pay for. Don't expect too much and you won't be disappointed."
+      },
+    },
+    Bookings: {
+      3: {
+        user_id: 612,
+        host_id: 18,
+        date: 10/19/2019,
+        location_id: 7645
+      },
+      16: {
+        user_id: 54,
+        host_id: 999,
+        date: 02/14/2020,
+        location_id: 666,
+      },
+    }
+  },
+ ui: {
+    loading: true/false
+    sort by distance
+    sort by reviews
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    search: ["Incorrect location"],
+    search: ["Invalid parameters"],
+  },
+  session: { currentUserId: 25 }
+ }
