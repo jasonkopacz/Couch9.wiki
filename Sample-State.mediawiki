@@ -5,28 +5,63 @@
         id: 1,
         description: "Very cozy, rustic charm. Relax inside or take a stroll to the nearby downtown area.",
         host_id: 482,
+        location_id: 900,
+        max_guests: 2,
+        last_minute_requests: no,
+        preferred gender: female,
+        kid_friendly: yes,
+        pet_friendly: yes,
+        smoking_allowed: no,
+        has_pets: no,
+        has_children: no,
+        smoking_at_home: no,
+        wheelchair_accessible: yes,
+        sleeping_arrangements: {private room: guest bedroom}
+        more_details: { roommate_situation: live alone.. w/ my dog, what_i_can_share_with_guests: Coffee/Dinner..}
       },
       2: {
         id: 2,
         description: "Smack-dab in the center of everything.",
         host_id: 57,
+        location_id: 33,
+        max_guests: 4,
+        last_minute_requests: no,
+        preferred gender: female,
+        kid_friendly: yes,
+        pet_friendly: yes,
+        smoking_allowed: no,
+        has_pets: no,
+        has_children: no,
+        smoking_at_home: no,
+        wheelchair_accessible: yes,
+        sleeping_arrangements: {public room: living room with lots of couches}
+        more_details: { roommate_situation: live alone, what_i_can_share_with_guests: local knowledge}
       },
-      3: {
-        id: 3,
-        description: "Countryside peaceful cottage. Relax your troubles away.",
-        host_id: 1,
-      }
     },
     Users: {
       482: {
         id: 482,
-        username: "Oldboy52",
-        email: "Oldboy52@gmail.com",        
+        fname: "James",
+        lname: "Turner",
+        email: "Oldboy52@gmail.com",
+        age: 29,
+        gender: M,
+        languages: [English, Spanish],
+        occupation: teacher,
+        education: [Masters Degree, Bachelors Degree],
+        about_me: "Easygoing, fun, outdoor person, outrageous planner, excellent organization skills"        
       },
       25: {
         id: 25,
-        username: "WorldTraveller10",
-        email: "Whatsupdude10@aol.com",
+        fname: "Hank",
+        lname: "Schrader",
+        email: "Schrader@gmail.com",
+        age: 50,
+        gender: M,
+        languages: [English, Spanish],
+        occupation: DEA Agent,
+        education: [Masters Degree, Bachelors Degree],
+        about_me: "Hardworker"   
       }
     },
     Reviews: {
@@ -50,16 +85,48 @@
       3: {
         user_id: 612,
         host_id: 18,
-        date: 10/19/2019,
+        start_date: 10/19/2019,
+        end_date: 10/21/2019,
         location_id: 7645
       },
       16: {
         user_id: 54,
         host_id: 999,
-        date: 02/14/2020,
+        start_date: 02/14/2019,
+        end_date: 02/15/2019,
         location_id: 666,
       },
-    }
+    },
+
+    Locations: {
+      7: {
+       name: "San Francisco, California",
+       location_id: 1
+       host_id: 54
+       photo_id: 33  
+      },
+      55: {
+       name: "New York City, New York",
+       location_id: 2
+       host_id: 875
+       photo_id: 12  
+      }
+    },
+    Photos: {
+      12: {
+       name: "Me",
+       category: "Profile",
+       location_id: 2,
+       user_id: 523  
+      },
+      55: {
+       name: "Bedroom",
+       category: "Home",
+       location_id: 44,
+       user_id: 3535,  
+      },
+    },
+
   },
  ui: {
     loading: true/false
