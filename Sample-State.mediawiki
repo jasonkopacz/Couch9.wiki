@@ -36,7 +36,7 @@
         more_details: { roommate_situation: live alone, what_i_can_share_with_guests: local knowledge}
       },
     },
-    Users: {
+    users: {
       482: {
         id: 482,
         fname: "James",
