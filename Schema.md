@@ -41,15 +41,15 @@ col name        | data type           | details
  host_id | integer     |not null, indexed, foreign key
  location_id   | integer   | not null, indexed, foreign key
  max_guests   | integer   | not null
- last_minute_requests   | string   | not null
+ last_minute_requests   | boolean   | not null
  preferred gender   | string   | not null
- kid_friendly   | string   |not null
- pet_friendly   | string   | not null
- smoking_allowed   | string   | not null
- has_pets   | string   | not null
- has_children   | string   | not null
-smoking_at_home   | string   | not null
-wheelchair_accessible   | string   | not null
+ kid_friendly   | boolean   |not null
+ pet_friendly   | boolean   | not null
+ smoking_allowed   | boolean   | not null
+ has_pets   | boolean   | not null
+ has_children   | boolean   | not null
+smoking_at_home   | boolean   | not null
+wheelchair_accessible   | boolean   | not null
 sleeping_arrangements   | text   | not null
 more details   | text   |not null
 created_at   | datetime     |not null
@@ -102,6 +102,6 @@ col name        | data type           | details
  ---        |:-------------:| -----:
  id      | integer | not null, primary key
  title   | string   | not null, indexed, unique
- category   | string   | not null
- location_id     | integer    |   not null, indexed, foreign key
- user_id    | integer      | not null, indexed, foreign key
+ photable_id    | integer    | indexed, unique, foreign key
+ photable_type   | string   
+
