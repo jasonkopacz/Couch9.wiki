@@ -4,8 +4,7 @@
       1: {
         id: 1,
         description: "Very cozy, rustic charm. Relax inside or take a stroll to the nearby downtown area.",
-        host_id: 482,
-        location_id: 900,
+        foreign_keys: [{host_id: 482}, {location_id: 900}]
         max_guests: 2,
         last_minute_requests: no,
         preferred gender: female,
@@ -22,8 +21,7 @@
       2: {
         id: 2,
         description: "Smack-dab in the center of everything.",
-        host_id: 57,
-        location_id: 33,
+        foreign_keys: [{host_id: 57}, {location_id: 33}],
         max_guests: 4,
         last_minute_requests: no,
         preferred gender: female,
@@ -103,13 +101,13 @@
        name: "San Francisco, California",
        location_id: 1
        host_id: 54
-       photo_id: 33  
+       photos: [33, 15]  
       },
       55: {
        name: "New York City, New York",
        location_id: 2
        host_id: 875
-       photo_id: 12  
+       photos: [10,11, 29]  
       }
     },
     Photos: {
@@ -130,8 +128,6 @@
   },
  ui: {
     loading: true/false
-    sort by distance
-    sort by reviews
   },
   errors: {
     login: ["Incorrect username/password combination"],
