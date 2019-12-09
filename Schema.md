@@ -28,10 +28,10 @@ updated_at    | datetime     |not null
 * index on review_id, unique: true
 * index on friend_id, unique: true
 * index on session_token, unique: true
-* location_id references spots
-* photo_id references photos
-* review_id references reviews
-* friend_id references users
+* location_id is polymorphic and references spots
+* photo_id is polymorphic and references photos
+* review_id is polymorphic and references reviews
+* friend_id is polymorphic and references users
 
 # spots
 col name        | data type           | details  
