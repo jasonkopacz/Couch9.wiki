@@ -1,6 +1,6 @@
  {
   entities: {
-    Spots: {
+    spots: {
       1: {
         id: 1,
         description: "Very cozy, rustic charm. Relax inside or take a stroll to the nearby downtown area.",
@@ -62,7 +62,7 @@
         about_me: "Hardworker"   
       }
     },
-    Reviews: {
+    reviews: {
       1: {
         author_id: 11,
         host_id: 482,
@@ -79,7 +79,7 @@
         body: "You get what you pay for. Don't expect too much and you won't be disappointed."
       },
     },
-    Bookings: {
+    bookings: {
       3: {
         user_id: 612,
         host_id: 18,
@@ -96,7 +96,7 @@
       },
     },
 
-    Locations: {
+    locations: {
       7: {
        name: "San Francisco, California",
        location_id: 1
@@ -110,7 +110,7 @@
        photos: [10,11, 29]  
       }
     },
-    Photos: {
+    photos: {
       12: {
        name: "Me",
        category: "Profile",
