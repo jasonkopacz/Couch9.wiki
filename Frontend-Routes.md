@@ -16,6 +16,9 @@ The following routes, defined in App, will render components between NavBar and 
 * /users/:userId
     * HostStatus
     * ProfileComponent
+    * SpotComponent
+    * ReviewsIndex
+        *ReviewsIndexItem
 * /friends
     * FriendsIndex
         * FriendIndexItem
