@@ -9,19 +9,17 @@ Couch9 is a Couchsurfing clone that allows users to request a place to stay anyw
 * Users must be logged in to request bookings and talk with other couch9ers
 
 ## 3. Spots (12/12/2019) 2 days
-* Logged in users can offer their homes to travelers to sleep in, choosing to do so in return for hanging out or experiencing each others stories.
-* Logged in users can update the qualities of their home as well as their availabilities.
+* Users can read the description, and any details, of a specific host and place to book.
 
 ## 4. Bookings (12/14/2019) 2 days
-* Logged in users can send booking requests
-* Logged in users can receive and accept/deny booking requests
+* Logged in users can view all of their upcoming bookings.
 
 ## 5. Spot Search (12/16/2019) 3 days
-* All users can search the world for people offering their homes for travelers to stay in.
-* Users can specify dates of availability for their searches.
+* All users can search through locations throughout the world and have it list an index of hosts in that area.
+
 
 ## 6. Reviews (12/19/2019) 2 days
-* Users can leave reviews for the people whose houses they have stayed in, only after completion of a booking.
-* Users can receive reviews from the person whose house they stayed at, only after completion of a booking.
+* Users can leave reviews for the people whose spots they have booked.
+* Users can receive reviews from the host of the booking.
 
 ## 7. Production README (12/21/2019) .5 days
